@@ -1,0 +1,47 @@
+{
+  "name": "@email-validation/payload-plugin",
+  "version": "1.0.1",
+  "description": "Payload 3 plugin: checks the email addresses saved into chosen fields, auth sign-ups and form builder submissions with email-validation.org, on the server.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Email Validation LLC <support@email-validation.org>",
+  "homepage": "https://email-validation.org/",
+  "keywords": [
+    "payload",
+    "payload-plugin",
+    "payloadcms",
+    "email",
+    "email-validation",
+    "email-verification"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "payload": "^3.97.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/email-validation-dev/email-validation-payload.git"
+  },
+  "bugs": {
+    "email": "support@email-validation.org"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
