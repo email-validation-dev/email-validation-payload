@@ -1,5 +1,5 @@
 // The API facts this plugin needs. Nothing here is a secret.
-export const VERSION = '1.0.2';
+export const VERSION = '1.0.3';
 /** The key under a field's `custom` that opts it in, and the plugin's name in Payload's config. */
 export const PLUGIN_NAME = 'email-validation-org';
 export const USER_AGENT = `email-validation-payload/${VERSION}`;

@@ -1,6 +1,6 @@
 {
   "name": "@email-validation/payload-plugin",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Payload 3 plugin: checks the email addresses saved into chosen fields, auth sign-ups and form builder submissions with email-validation.org, on the server.",
   "type": "module",
   "license": "MIT",

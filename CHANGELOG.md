@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.0.3] - 2027-01-01
+
+- The instructions in the download now install the package from npm. No change in the code. Please update to
+  1.0.3.
+
 ## [1.0.2] - 2026-12-31
 
 - Security fixes. Please update to 1.0.2.

@@ -1,7 +1,7 @@
-export declare const VERSION = "1.0.2";
+export declare const VERSION = "1.0.3";
 /** The key under a field's `custom` that opts it in, and the plugin's name in Payload's config. */
 export declare const PLUGIN_NAME = "email-validation-org";
-export declare const USER_AGENT = "email-validation-payload/1.0.2";
+export declare const USER_AGENT = "email-validation-payload/1.0.3";
 /** Our two API hosts (same keys and credits). The key goes to these two origins and nowhere else. */
 export declare const HOSTS: {
     readonly us: 'https://api.email-validation.org';
